@@ -1,0 +1,1 @@
+I took step by step screenshots while I am deplying windows server in Azure which helps me later to deploye again and it also helps to people who are learning about Azure evironment or curious about Azure platform to work with.
